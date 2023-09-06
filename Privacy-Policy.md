@@ -1,0 +1,1 @@
+User's github login will be required when user is authenticating GitCode with Github. After the user successfully authenticates, GitCode will store user's Github token in chrome storage. This will allow GitCode to upload user's leetcode submission to Github. No other user's personal information will be stored other than Github token
